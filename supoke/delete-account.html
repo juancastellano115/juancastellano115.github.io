@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eliminar cuenta · Supoke</title>
+  <meta name="description" content="Cómo solicitar la eliminación de tu cuenta y datos en Supoke." />
+  <style>
+    :root {
+      --bg: #ffffff; --fg: #1c1917; --muted: #6b6560; --accent: #f0592c;
+      --border: #ececec; --card: #faf9f8; --maxw: 720px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #191614; --fg: #f4f1ee; --muted: #a39d97; --accent: #ff7043;
+        --border: #2c2825; --card: #201d1a; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65; font-size: 17px; -webkit-font-smoothing: antialiased; }
+    .wrap { max-width: var(--maxw); margin: 0 auto; padding: 48px 22px 96px; }
+    header.hero { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+    .logo { width: 46px; height: 46px; border-radius: 12px;
+      background: linear-gradient(135deg, #f0592c, #ff8a5c);
+      display: flex; align-items: center; justify-content: center; font-size: 24px; flex: 0 0 auto;
+      box-shadow: 0 4px 14px rgba(240,89,44,.25); }
+    h1 { font-size: 30px; margin: 0; letter-spacing: -.02em; }
+    .sub { color: var(--muted); font-size: 15px; margin: 4px 0 0; }
+    .toggle { display: inline-flex; gap: 4px; margin: 26px 0 34px;
+      background: var(--card); border: 1px solid var(--border); border-radius: 999px; padding: 4px; }
+    .toggle button { appearance: none; border: 0; cursor: pointer; font: inherit; font-size: 14px;
+      font-weight: 600; padding: 7px 18px; border-radius: 999px; background: transparent; color: var(--muted); }
+    .toggle button.active { background: var(--accent); color: #fff; }
+    h2 { font-size: 20px; margin: 36px 0 10px; letter-spacing: -.01em; }
+    p { margin: 0 0 14px; }
+    ol, ul { margin: 0 0 14px; padding-left: 22px; } li { margin: 7px 0; }
+    a { color: var(--accent); }
+    strong { font-weight: 700; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+      padding: 4px 20px; margin: 16px 0; }
+    .muted { color: var(--muted); font-size: 14px; }
+    .btn { display: inline-block; background: var(--accent); color: #fff; text-decoration: none;
+      font-weight: 700; padding: 12px 22px; border-radius: 12px; margin: 6px 0 4px; }
+    hr { border: 0; border-top: 1px solid var(--border); margin: 40px 0; }
+    footer { color: var(--muted); font-size: 13px; text-align: center; }
+    .lang { display: none; } .lang.active { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="logo">💨</div>
+      <div>
+        <h1>Supoke</h1>
+        <p class="sub" data-t="subtitle">Eliminar cuenta y datos</p>
+      </div>
+    </header>
+
+    <div class="toggle" role="tablist" aria-label="Idioma / Language">
+      <button id="btn-es" class="active" onclick="setLang('es')">Español</button>
+      <button id="btn-en" onclick="setLang('en')">English</button>
+    </div>
+
+    <!-- ESPAÑOL -->
+    <section class="lang active" id="lang-es">
+      <p>Esta página explica cómo eliminar tu cuenta de <strong>Supoke</strong> y todos los datos
+      asociados, desarrollada por <strong>Juan Castellano</strong>.</p>
+
+      <h2>Opción 1 — Desde la aplicación (inmediato)</h2>
+      <ol>
+        <li>Abre <strong>Supoke</strong> e inicia sesión.</li>
+        <li>Ve a <strong>Perfil</strong>.</li>
+        <li>Pulsa <strong>Eliminar cuenta</strong>.</li>
+        <li>Confirma. Tu cuenta y datos se borran de forma permanente al instante.</li>
+      </ol>
+
+      <h2>Opción 2 — Por correo electrónico</h2>
+      <p>Si no puedes acceder a la app, escribe desde el correo de tu cuenta a la dirección de abajo con
+      el asunto <strong>«Eliminar mi cuenta»</strong>. Procesamos la solicitud en un máximo de 30 días.</p>
+      <p><a class="btn" href="mailto:juancastellano115@gmail.com?subject=Eliminar%20mi%20cuenta%20Supoke">Solicitar eliminación por correo</a></p>
+      <p class="muted">juancastellano115@gmail.com</p>
+
+      <h2>Qué datos se eliminan</h2>
+      <p>Se borran de forma <strong>permanente</strong>:</p>
+      <ul>
+        <li>Tu cuenta de autenticación (correo / Google).</li>
+        <li>Tu perfil (nombre, foto, línea base, objetivos).</li>
+        <li>Todos tus registros de consumo y gasto.</li>
+        <li>Tu histórico mensual.</li>
+        <li>Tu entrada en la clasificación de Retos.</li>
+      </ul>
+      <div class="card">
+        <p class="muted">No se conserva ningún dato tras la eliminación. La acción es irreversible.</p>
+      </div>
+      <p class="muted">Ver también la <a href="./">Política de Privacidad</a>.</p>
+    </section>
+
+    <!-- ENGLISH -->
+    <section class="lang" id="lang-en">
+      <p>This page explains how to delete your <strong>Supoke</strong> account and all associated data.
+      App developed by <strong>Juan Castellano</strong>.</p>
+
+      <h2>Option 1 — From the app (immediate)</h2>
+      <ol>
+        <li>Open <strong>Supoke</strong> and sign in.</li>
+        <li>Go to <strong>Profile</strong>.</li>
+        <li>Tap <strong>Delete account</strong>.</li>
+        <li>Confirm. Your account and data are permanently erased instantly.</li>
+      </ol>
+
+      <h2>Option 2 — By email</h2>
+      <p>If you can't access the app, email us from your account address with the subject
+      <strong>“Delete my account”</strong>. We process requests within 30 days.</p>
+      <p><a class="btn" href="mailto:juancastellano115@gmail.com?subject=Delete%20my%20Supoke%20account">Request deletion by email</a></p>
+      <p class="muted">juancastellano115@gmail.com</p>
+
+      <h2>What gets deleted</h2>
+      <p><strong>Permanently</strong> erased:</p>
+      <ul>
+        <li>Your authentication account (email / Google).</li>
+        <li>Your profile (name, photo, baseline, goals).</li>
+        <li>All your consumption and spending records.</li>
+        <li>Your monthly history.</li>
+        <li>Your Challenges leaderboard entry.</li>
+      </ul>
+      <div class="card">
+        <p class="muted">No data is retained after deletion. The action is irreversible.</p>
+      </div>
+      <p class="muted">See also the <a href="./">Privacy Policy</a>.</p>
+    </section>
+
+    <hr />
+    <footer>© 2026 Juan Castellano · Supoke</footer>
+  </div>
+
+  <script>
+    function setLang(l) {
+      var es = l === 'es';
+      document.getElementById('lang-es').classList.toggle('active', es);
+      document.getElementById('lang-en').classList.toggle('active', !es);
+      document.getElementById('btn-es').classList.toggle('active', es);
+      document.getElementById('btn-en').classList.toggle('active', !es);
+      document.documentElement.lang = l;
+      document.querySelector('[data-t="subtitle"]').textContent = es ? 'Eliminar cuenta y datos' : 'Delete account and data';
+      document.title = (es ? 'Eliminar cuenta' : 'Delete account') + ' · Supoke';
+    }
+  </script>
+</body>
+</html>

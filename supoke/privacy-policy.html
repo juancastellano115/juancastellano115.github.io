@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad · Supoke</title>
+  <meta name="description" content="Política de privacidad de la aplicación Supoke (Juan Castellano)." />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #1c1917;
+      --muted: #6b6560;
+      --accent: #f0592c;
+      --border: #ececec;
+      --card: #faf9f8;
+      --maxw: 760px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #191614;
+        --fg: #f4f1ee;
+        --muted: #a39d97;
+        --accent: #ff7043;
+        --border: #2c2825;
+        --card: #201d1a;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      font-size: 17px;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: var(--maxw);
+      margin: 0 auto;
+      padding: 48px 22px 96px;
+    }
+    header.hero {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 8px;
+    }
+    .logo {
+      width: 46px; height: 46px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #f0592c, #ff8a5c);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 24px; flex: 0 0 auto;
+      box-shadow: 0 4px 14px rgba(240,89,44,.25);
+    }
+    h1 { font-size: 30px; margin: 0; letter-spacing: -.02em; }
+    .sub { color: var(--muted); font-size: 15px; margin: 4px 0 0; }
+    .toggle {
+      display: inline-flex; gap: 4px; margin: 26px 0 34px;
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 999px; padding: 4px;
+    }
+    .toggle button {
+      appearance: none; border: 0; cursor: pointer;
+      font: inherit; font-size: 14px; font-weight: 600;
+      padding: 7px 18px; border-radius: 999px;
+      background: transparent; color: var(--muted);
+    }
+    .toggle button.active { background: var(--accent); color: #fff; }
+    h2 {
+      font-size: 20px; margin: 40px 0 10px; letter-spacing: -.01em;
+      padding-top: 8px;
+    }
+    h2 .n { color: var(--accent); font-variant-numeric: tabular-nums; margin-right: 8px; }
+    p { margin: 0 0 14px; }
+    ul { margin: 0 0 14px; padding-left: 22px; }
+    li { margin: 6px 0; }
+    a { color: var(--accent); }
+    strong { font-weight: 700; }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 4px 20px; margin: 16px 0;
+    }
+    .muted { color: var(--muted); font-size: 14px; }
+    hr { border: 0; border-top: 1px solid var(--border); margin: 40px 0; }
+    footer { color: var(--muted); font-size: 13px; text-align: center; }
+    table { width: 100%; border-collapse: collapse; margin: 8px 0 18px; font-size: 15px; }
+    th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { color: var(--muted); font-weight: 600; font-size: 13px; text-transform: uppercase; letter-spacing: .03em; }
+    .lang { display: none; }
+    .lang.active { display: block; }
+    .tag {
+      display: inline-block; font-size: 12px; font-weight: 600;
+      color: var(--accent); background: rgba(240,89,44,.1);
+      padding: 2px 9px; border-radius: 999px; margin-left: 6px; vertical-align: middle;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="logo">💨</div>
+      <div>
+        <h1>Supoke</h1>
+        <p class="sub" data-t="subtitle">Política de Privacidad</p>
+      </div>
+    </header>
+
+    <div class="toggle" role="tablist" aria-label="Idioma / Language">
+      <button id="btn-es" class="active" onclick="setLang('es')">Español</button>
+      <button id="btn-en" onclick="setLang('en')">English</button>
+    </div>
+
+    <!-- ============================= ESPAÑOL ============================= -->
+    <section class="lang active" id="lang-es">
+      <p class="muted"><strong>Última actualización:</strong> 4 de julio de 2026</p>
+
+      <p>Esta Política de Privacidad describe cómo la aplicación móvil <strong>Supoke</strong> (la «App»),
+      desarrollada por <strong>Juan Castellano</strong> (el «Responsable», «yo»), recoge, utiliza,
+      almacena y protege tu información. Supoke es una app para ayudarte a controlar y reducir tu consumo
+      de tabaco. Al usar la App aceptas las prácticas descritas en este documento.</p>
+
+      <h2><span class="n">1.</span>Responsable del tratamiento</h2>
+      <p>El responsable del tratamiento de tus datos es Juan Castellano. Puedes contactar en cualquier
+      momento en <a href="mailto:juancastellano115@gmail.com">juancastellano115@gmail.com</a>.</p>
+
+      <h2><span class="n">2.</span>Datos que recogemos</h2>
+      <p>Para que la App funcione, recogemos y almacenamos los siguientes datos:</p>
+      <table>
+        <thead>
+          <tr><th>Categoría</th><th>Datos concretos</th><th>Cuándo</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Datos de cuenta</td><td>Dirección de correo electrónico y contraseña (cifrada por el proveedor).</td><td>Al registrarte con email.</td></tr>
+          <tr><td>Perfil de Google</td><td>Nombre, dirección de correo y foto de perfil.</td><td>Si inicias sesión con Google.</td></tr>
+          <tr><td>Datos de uso del hábito</td><td>Nombre elegido, consumo de cigarrillos, gasto, cantidad que fumabas antes (línea base), objetivos, retos e histórico mensual.</td><td>Durante el uso normal de la App.</td></tr>
+          <tr><td>Identificador técnico</td><td>Token del dispositivo para notificaciones locales (permanece en el dispositivo).</td><td>Si activas los recordatorios.</td></tr>
+        </tbody>
+      </table>
+      <div class="card">
+        <p class="muted"><strong>Datos sobre salud.</strong> La información sobre tu consumo de tabaco puede
+        considerarse un dato relativo a la salud. La tratamos únicamente para prestarte el servicio de la App
+        y nunca con fines publicitarios ni de perfilado. La base legal es tu consentimiento explícito, que
+        otorgas al registrarte y usar la App.</p>
+      </div>
+
+      <h2><span class="n">3.</span>Finalidad y base legal</h2>
+      <ul>
+        <li><strong>Prestación del servicio</strong> (ejecución del contrato / consentimiento): crear tu cuenta, guardar tu progreso, calcular estadísticas y sincronizar tus datos entre sesiones.</li>
+        <li><strong>Función social «Retos»</strong> (consentimiento): permitir que compitas con amigos.</li>
+        <li><strong>Recordatorios</strong> (consentimiento): enviarte notificaciones locales si las activas.</li>
+      </ul>
+
+      <h2><span class="n">4.</span>Información compartida con otros usuarios<span class="tag">Importante</span></h2>
+      <p>La App incluye una función de <strong>Retos</strong> con una clasificación (leaderboard) entre amigos.
+      Si te unes a un reto o añades amigos mediante tu código de invitación, los siguientes datos serán
+      <strong>visibles para esos otros usuarios</strong>:</p>
+      <ul>
+        <li>El <strong>nombre</strong> que hayas elegido.</li>
+        <li>Tu <strong>gasto</strong> y número de unidades del mes en curso.</li>
+        <li>Tu <strong>código de invitación</strong> de 6 caracteres.</li>
+      </ul>
+      <p>Esta función es opcional. Si no te unes a ningún reto ni compartes tu código, estos datos no se
+      muestran a nadie más. Puedes elegir un nombre que no te identifique.</p>
+
+      <h2><span class="n">5.</span>Proveedores y terceros (encargados del tratamiento)</h2>
+      <p>Tus datos se almacenan en la infraestructura de <strong>Google Firebase</strong>, que actúa como
+      encargado del tratamiento por cuenta del Responsable. En concreto utilizamos:</p>
+      <ul>
+        <li><strong>Firebase Authentication</strong> — gestión de cuentas y contraseñas.</li>
+        <li><strong>Google Sign-In</strong> — inicio de sesión opcional con tu cuenta de Google.</li>
+        <li><strong>Cloud Firestore</strong> — base de datos donde se guarda tu perfil y tu progreso.</li>
+      </ul>
+      <p>El tratamiento por parte de Google se rige por su propia política de privacidad:
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>
+      y por las condiciones de Firebase: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a>.
+      Google puede tratar datos fuera del Espacio Económico Europeo bajo las garantías legales correspondientes
+      (cláusulas contractuales tipo).</p>
+      <p><strong>No vendemos ni cedemos tus datos personales a terceros con fines comerciales ni publicitarios.</strong></p>
+      <p>Además, si utilizas la opción «Compartir mi reto», el contenido se comparte a través del selector de
+      compartir de tu propio dispositivo (por ejemplo, mensajería o redes sociales), según tu elección.</p>
+
+      <h2><span class="n">6.</span>Conservación de los datos</h2>
+      <p>Conservamos tus datos mientras mantengas tu cuenta activa. Puedes eliminar tu cuenta en cualquier
+      momento desde <strong>Perfil → Eliminar cuenta</strong>. Al hacerlo se borran de forma permanente tu
+      perfil, tus registros de consumo, tu histórico mensual y tu entrada en la clasificación, así como tu
+      cuenta de autenticación.</p>
+
+      <h2><span class="n">7.</span>Tus derechos</h2>
+      <p>De acuerdo con el Reglamento General de Protección de Datos (RGPD), tienes derecho a:</p>
+      <ul>
+        <li><strong>Acceso</strong> — saber qué datos tenemos sobre ti.</li>
+        <li><strong>Rectificación</strong> — corregir datos inexactos (puedes editar tu nombre y datos en la App).</li>
+        <li><strong>Supresión</strong> — eliminar tu cuenta y todos tus datos.</li>
+        <li><strong>Portabilidad</strong> — recibir tus datos en un formato estructurado.</li>
+        <li><strong>Oposición y limitación</strong> del tratamiento.</li>
+      </ul>
+      <p>Puedes ejercer estos derechos desde la propia App o escribiendo a
+      <a href="mailto:juancastellano115@gmail.com">juancastellano115@gmail.com</a>. También tienes derecho a
+      presentar una reclamación ante la Agencia Española de Protección de Datos
+      (<a href="https://www.aepd.es" target="_blank" rel="noopener">aepd.es</a>).</p>
+
+      <h2><span class="n">8.</span>Seguridad</h2>
+      <p>La comunicación con los servidores se realiza mediante conexiones cifradas (HTTPS/TLS) y el acceso a
+      los datos está restringido por reglas de seguridad que garantizan que cada usuario solo puede acceder a
+      su propia información (salvo los datos que decidas compartir en los Retos, descritos en el apartado 4).</p>
+
+      <h2><span class="n">9.</span>Privacidad de los menores</h2>
+      <p>Supoke está dirigida a personas mayores de edad, ya que trata sobre el consumo de tabaco. No está
+      destinada a menores de 14 años y no recogemos conscientemente datos de menores de esa edad. Si crees que
+      un menor nos ha facilitado datos, contáctanos para eliminarlos.</p>
+
+      <h2><span class="n">10.</span>Cambios en esta política</h2>
+      <p>Podemos actualizar esta Política de Privacidad ocasionalmente. La versión vigente estará siempre
+      disponible en esta página, con su fecha de «Última actualización».</p>
+
+      <h2><span class="n">11.</span>Contacto</h2>
+      <p>Para cualquier duda sobre esta política o el tratamiento de tus datos, escribe a
+      <a href="mailto:juancastellano115@gmail.com">juancastellano115@gmail.com</a>.</p>
+    </section>
+
+    <!-- ============================= ENGLISH ============================= -->
+    <section class="lang" id="lang-en">
+      <p class="muted"><strong>Last updated:</strong> July 4, 2026</p>
+
+      <p>This Privacy Policy describes how the mobile application <strong>Supoke</strong> (the “App”),
+      developed by <strong>Juan Castellano</strong> (the “Controller”, “I”), collects, uses, stores and
+      protects your information. Supoke is an app that helps you track and reduce your tobacco consumption.
+      By using the App you agree to the practices described in this document.</p>
+
+      <h2><span class="n">1.</span>Data Controller</h2>
+      <p>The controller of your data is Juan Castellano. You can reach out at any time at
+      <a href="mailto:juancastellano115@gmail.com">juancastellano115@gmail.com</a>.</p>
+
+      <h2><span class="n">2.</span>Data we collect</h2>
+      <p>For the App to work, we collect and store the following data:</p>
+      <table>
+        <thead>
+          <tr><th>Category</th><th>Specific data</th><th>When</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Account data</td><td>Email address and password (encrypted by the provider).</td><td>When you sign up with email.</td></tr>
+          <tr><td>Google profile</td><td>Name, email address and profile picture.</td><td>If you sign in with Google.</td></tr>
+          <tr><td>Habit usage data</td><td>Chosen name, cigarette consumption, spending, how much you used to smoke (baseline), goals, challenges and monthly history.</td><td>During normal use of the App.</td></tr>
+          <tr><td>Technical identifier</td><td>Device token for local notifications (stays on the device).</td><td>If you enable reminders.</td></tr>
+        </tbody>
+      </table>
+      <div class="card">
+        <p class="muted"><strong>Health-related data.</strong> Information about your tobacco consumption may be
+        considered health-related data. We process it solely to provide the App's service, never for advertising
+        or profiling. The legal basis is your explicit consent, given when you register and use the App.</p>
+      </div>
+
+      <h2><span class="n">3.</span>Purpose and legal basis</h2>
+      <ul>
+        <li><strong>Service delivery</strong> (contract / consent): create your account, save your progress, compute statistics and sync your data across sessions.</li>
+        <li><strong>Social “Challenges” feature</strong> (consent): let you compete with friends.</li>
+        <li><strong>Reminders</strong> (consent): send you local notifications if you enable them.</li>
+      </ul>
+
+      <h2><span class="n">4.</span>Information shared with other users<span class="tag">Important</span></h2>
+      <p>The App includes a <strong>Challenges</strong> feature with a friends leaderboard. If you join a
+      challenge or add friends using your invite code, the following data will be
+      <strong>visible to those other users</strong>:</p>
+      <ul>
+        <li>The <strong>name</strong> you have chosen.</li>
+        <li>Your <strong>spending</strong> and number of units for the current month.</li>
+        <li>Your 6-character <strong>invite code</strong>.</li>
+      </ul>
+      <p>This feature is optional. If you don't join any challenge or share your code, this data is not shown to
+      anyone. You may choose a name that does not identify you.</p>
+
+      <h2><span class="n">5.</span>Providers and third parties (processors)</h2>
+      <p>Your data is stored on <strong>Google Firebase</strong> infrastructure, acting as a data processor on
+      behalf of the Controller. Specifically we use:</p>
+      <ul>
+        <li><strong>Firebase Authentication</strong> — account and password management.</li>
+        <li><strong>Google Sign-In</strong> — optional login with your Google account.</li>
+        <li><strong>Cloud Firestore</strong> — database storing your profile and progress.</li>
+      </ul>
+      <p>Google's processing is governed by its own privacy policy:
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>
+      and by the Firebase terms: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a>.
+      Google may process data outside the European Economic Area under the appropriate legal safeguards
+      (standard contractual clauses).</p>
+      <p><strong>We do not sell or share your personal data with third parties for commercial or advertising purposes.</strong></p>
+      <p>Additionally, if you use the “Share my challenge” option, the content is shared through your own device's
+      share sheet (e.g. messaging or social apps), at your choice.</p>
+
+      <h2><span class="n">6.</span>Data retention</h2>
+      <p>We keep your data for as long as your account is active. You can delete your account at any time from
+      <strong>Profile → Delete account</strong>. Doing so permanently erases your profile, consumption records,
+      monthly history and leaderboard entry, as well as your authentication account.</p>
+
+      <h2><span class="n">7.</span>Your rights</h2>
+      <p>Under the General Data Protection Regulation (GDPR), you have the right to:</p>
+      <ul>
+        <li><strong>Access</strong> — know what data we hold about you.</li>
+        <li><strong>Rectification</strong> — correct inaccurate data (you can edit your name and data in the App).</li>
+        <li><strong>Erasure</strong> — delete your account and all your data.</li>
+        <li><strong>Portability</strong> — receive your data in a structured format.</li>
+        <li><strong>Objection and restriction</strong> of processing.</li>
+      </ul>
+      <p>You can exercise these rights from within the App or by writing to
+      <a href="mailto:juancastellano115@gmail.com">juancastellano115@gmail.com</a>. You also have the right to
+      lodge a complaint with your local data protection authority (in Spain, the Agencia Española de Protección
+      de Datos, <a href="https://www.aepd.es" target="_blank" rel="noopener">aepd.es</a>).</p>
+
+      <h2><span class="n">8.</span>Security</h2>
+      <p>Communication with the servers uses encrypted connections (HTTPS/TLS) and data access is restricted by
+      security rules ensuring each user can only access their own information (except the data you choose to
+      share in Challenges, described in section 4).</p>
+
+      <h2><span class="n">9.</span>Children's privacy</h2>
+      <p>Supoke is intended for adults, as it concerns tobacco consumption. It is not directed at children under
+      14 and we do not knowingly collect data from children under that age. If you believe a minor has provided
+      us with data, please contact us so we can delete it.</p>
+
+      <h2><span class="n">10.</span>Changes to this policy</h2>
+      <p>We may update this Privacy Policy occasionally. The current version will always be available on this
+      page, with its “Last updated” date.</p>
+
+      <h2><span class="n">11.</span>Contact</h2>
+      <p>For any questions about this policy or the processing of your data, write to
+      <a href="mailto:juancastellano115@gmail.com">juancastellano115@gmail.com</a>.</p>
+    </section>
+
+    <hr />
+    <footer>
+      © 2026 Juan Castellano · Supoke
+    </footer>
+  </div>
+
+  <script>
+    function setLang(l) {
+      var es = l === 'es';
+      document.getElementById('lang-es').classList.toggle('active', es);
+      document.getElementById('lang-en').classList.toggle('active', !es);
+      document.getElementById('btn-es').classList.toggle('active', es);
+      document.getElementById('btn-en').classList.toggle('active', !es);
+      document.documentElement.lang = l;
+      document.querySelector('[data-t="subtitle"]').textContent = es ? 'Política de Privacidad' : 'Privacy Policy';
+      document.title = (es ? 'Política de Privacidad' : 'Privacy Policy') + ' · Supoke';
+    }
+  </script>
+</body>
+</html>
